@@ -1,0 +1,12 @@
+$schema: https://azuremlschemas.azureedge.net/latest/commandJob.schema.json
+code: .
+command: python model1.py --trainingdata ${{ inputs.training_data }}
+inputs:
+  training_data:
+    type: uri_file
+    path: azureml:Cleandataset:1
+
+environment: azureml://registries/azureml/environments/sklearn-1.1/versions/14
+compute: Compute1
+experiment_name: Assignment_2 
+description: Assignment 2 where iterations will be implemented 

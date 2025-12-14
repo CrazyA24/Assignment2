@@ -1,0 +1,5 @@
+docker build -t maqsood:assignment2 .
+
+docker run --rm -p 5000:5000 maqsood:assignment2
+
+Invoke-RestMethod -ContentType "application/json" -Uri http://localhost:5000/invocations -Method POST -body '{"inputs": [[0,0]], "params": {}}'
